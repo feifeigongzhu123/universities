@@ -14,6 +14,13 @@ tmp/
 assets/covers/**/*.png
 assets/majors/**/*.png
 
+# 选科视频中间文件
+video/subject-choice/frames/
+video/subject-choice/voices/
+video/subject-choice/scene*.mp4
+video/subject-choice/silent.mp4
+video/subject-choice/check_*.png
+
 # 系统文件
 .DS_Store
 Thumbs.db
